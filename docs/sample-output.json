@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "Routes checked": 3,
+    "Passing contracts": 2,
+    "Regressions": 1
+  },
+  "rows": [
+    {
+      "route": "/missing",
+      "expected": 404,
+      "observed": 500,
+      "passed": 0
+    },
+    {
+      "route": "/health",
+      "expected": 200,
+      "observed": 200,
+      "passed": 1
+    },
+    {
+      "route": "/report",
+      "expected": 200,
+      "observed": 200,
+      "passed": 1
+    }
+  ]
+}

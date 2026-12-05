@@ -1,0 +1,14 @@
+{
+  "description": "Checks expected and observed HTTP status codes and flags routes that fail their response contract.",
+  "topics": [
+    "api-testing",
+    "quality-assurance",
+    "regression-testing",
+    "postman",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "20bf54255505082eaff665bb94fdd4241a5e84a1"
+}
